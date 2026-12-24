@@ -7,7 +7,7 @@
 An original DIY fragrance formula inspired by Santal 33, written for a home
 perfumer: top, heart and base notes in grams (10.00 g concentrate batch),
 a 20% dilution, mixing and maceration/curing steps, five failure fixes,
-and a patch-test safety note — in 985 characters, under the 1000-character cap.
+and a patch-test safety note — in 997 characters, under the 1000-character cap.
 
 `main.py` scores nine candidate variants in-program on scent balance
 (sandalwood-led, creamy, slightly smoky and leathery), realism (weighable

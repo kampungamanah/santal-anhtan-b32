@@ -57,7 +57,7 @@ def render(a):
         f"birch tar 10% (leather) {a[6]:.2f}g; labdanum+benzoin (amber) {a[7]:.2f}g; "
         f"ambroxan {a[8]:.2f}g; Iso E Super {a[9]:.2f}g\n"
         "Mix base>heart>top in glass; pre-dissolve ambroxan in alcohol. "
-        "Rest 7 days dark. Dilute 4.00g + 16.00g perfumer's alcohol "
+        "Rest 7d dark, labelled+dated. Dilute 4.00g + 16.00g perfumer's alcohol "
         "= 20.00g at 20%. Macerate/cure 4-6 wks cool+dark, shake daily wk1, "
         "then weekly; blotter-test weekly, coffee-filter if cloudy.\n"
         "Fixes: too smoky/leathery: halve birch tar; too powdery: cut orris 0.20g, "
